@@ -8,7 +8,8 @@ nav_order: 7
 # Glossar
 
 ## Player's Guide
-| en             | de                  |
+
+| **en**         | **de**              |
 | -------------- | ------------------- |
 | Aurifex        | Aurifex             |
 | Barber-Surgeon | Feldscher           |
@@ -39,7 +40,7 @@ nav_order: 7
 ## Warden's Guide
 
 ### Seeds
-| en                       | de                |
+| **en**                       | **de**                |
 | ------------------------ | ----------------- |
 | adventages               | Ressourcen        |
 | agenda                   | Agenda            |
@@ -58,7 +59,7 @@ nav_order: 7
 
 ### Bestiary
 
-| en                | de                    |
+| **en**            | **de**                |
 | ----------------- | --------------------- |
 | Acolyte           | Kultist               |
 | Aranea            | Aranea                |
@@ -146,9 +147,8 @@ nav_order: 7
 | Zombie            | Zombie                |
 
 ### Spellbooks
-| **en**             | **de**         |
-| :-------------------- | :---------------------- 
-|
+| **en**                | **de**              |
+| :-------------------- | :---------------------- |
 | **Adhere**            | Kleber                  |
 | **Anchor**            | Drahtseil               |
 | **Animate Object**    | Gegenstand Beleben      |
