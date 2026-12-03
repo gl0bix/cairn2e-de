@@ -146,8 +146,9 @@ nav_order: 7
 | Zombie            | Zombie                |
 
 ### Spellbooks
-| **Spell**             | **Description**         |
-| :-------------------- | :---------------------- |
+| **en**             | **de**         |
+| :-------------------- | :---------------------- 
+|
 | **Adhere**            | Kleber                  |
 | **Anchor**            | Drahtseil               |
 | **Animate Object**    | Gegenstand Beleben      |
