@@ -1,5 +1,3 @@
-Glossar
-
 ---
 layout: default
 title: Glossar
@@ -83,7 +81,7 @@ nav_order: 7
 | Eye of Terror     | Schreckensauge        |
 | Frost Elf         | Frostelf              |
 | Gargoyle          | Gargoyle              |
-| Gelatinous Ooze   | Gallertschleim        |
+| Gelatinous Ooze   | Gallertamöbe          |
 | Ghost             | Geist                 |
 | Ghoul             | Guhl                  |
 | Giant Scorpion    | Riesenskorpion        |
@@ -146,3 +144,108 @@ nav_order: 7
 | Wood Troll        | Borkentroll           |
 | Wyvern            | Wyvern                |
 | Zombie            | Zombie                |
+
+### Spellbooks
+| **Spell**             | **Description**         |
+| :-------------------- | :---------------------- |
+| **Adhere**            | Kleber                  |
+| **Anchor**            | Drahtseil               |
+| **Animate Object**    | Gegenstand Beleben      |
+| **Anthropomorphize**  | Anthropomorphisieren    |
+| **Arcane Eye**        | Magisches Auge          |
+| **Astral Prison**     | Astralgefängnis         |
+| **Attract**           | Anziehung               |
+| **Auditory Illusion** | Geisterhaftes Geräusch  |
+| **Babble**            | Plappern                |
+| **Bait Flower**       | Köderblume              |
+| **Beast Form**        | Bestiengestalt          |
+| **Befuddle**          | Benebelt                |
+| **Body Swap**         | Körpertausch            |
+| **Charm**             | Bezaubern               |
+| **Command**           | Befehl                  |
+| **Comprehend**        | Verstehen               |
+| **Cone of Foam**      | Schaumkanone            |
+| **Control Plants**    | Pflanzen beherrschen    |
+| **Control Weather**   | Wetterkontrolle         |
+| **Cure Wounds**       | Wunden Heilen           |
+| **Deafen**            | Taubheit                |
+| **Detect Magic**      | Magie erkennen          |
+| **Disassemble**       | Zerlegen                |
+| **Disguise**          | Verkleiden              |
+| **Displace**          | Versatz                 |
+| **Earthquake**        | Erdbeben                |
+| **Elasticity**        | Elastizität             |
+| **Elemental Wall**    | Elementarwand           |
+| **Filch**             | Diebstahl               |
+| **Fish Lung**         | Kiemen                  |
+| **Flare**             | Leuchtkugel             |
+| **Fog Cloud**         | Nebelschwade            |
+| **Frenzy**            | Raserei                 |
+| **Gate**              | Portal                  |
+| **Gravity Shift**     | Schwerkraftverschiebung |
+| **Greed**             | Gier                    |
+| **Haste**             | Hast                    |
+| **Hatred**            | Hass                    |
+| **Hear Whispers**     | Lauschen                |
+| **Hover**             | Schweben                |
+| **Hypnotize**         | Hypnose                 |
+| **Icy Touch**         | Eisige Berührung        |
+| **Identify Owner**    | Besitzer Bestimmen      |
+| **Illuminate**        | Leuchte                 |
+| **Invisible Tether**  | Unsichtbare Fesseln     |
+| **Knock**             | Klopfen                 |
+| **Leap**              | Sprung                  |
+| **Liquid Air**        | Flüssige Luft           |
+| **Magic Dampener**    | Magiedämpfer            |
+| **Manse**             | Anwesen                 |
+| **Marble Craze**      | Murmelrausch            |
+| **Masquerade**        | Maskerade               |
+| **Miniaturize**       | Verkleinern             |
+| **Mirror Image**      | Spiegelbild             |
+| **Mirrorwalk**        | Spiegelgang             |
+| **Multiarm**          | Zusätzlicher Arm        |
+| **Night Sphere**      | Sphäre der Nacht        |
+| **Objectify**         | Objektwerdung           |
+| **Ooze Form**         | Amöbenform              |
+| **Pacify**            | Beschwichtigen          |
+| **Passage**           | Durchgang               |
+| **Phobia**            | Phobie                  |
+| **Pit**               | Grube                   |
+| **Primal Surge**      | Evolution               |
+| **Push/Pull**         | Gegenstand bewegen      |
+| **Raise Dead**        | Tote erwecken           |
+| **Raise Spirit**      | Geister erwecken        |
+| **Read Mind**         | Gedanken Erkennen       |
+| **Repel**             | Abstoßen                |
+| **Scry**              | Ausspähen               |
+| **Sculpt Elements**   | Moellieren              |
+| **Sense**             | Aufspüren               |
+| **Shield**            | Schild                  |
+| **Shroud**            | Schleier                |
+| **Shuffle**           | Wechsel                 |
+| **Skillful Repair**   | Zusammenfügen           |
+| **Sleep**             | Schlaf                  |
+| **Slick**             | Glätten                 |
+| **Smoke Form**        | Rauchgestalt            |
+| **Sniff**             | Schnüffel               |
+| **Snuff**             | Abdunkeln               |
+| **Sort**              | Sortieren               |
+| **Spellsaw**          | Unkrautvernichter       |
+| **Spider Climb**      | Spinnenklettern         |
+| **Swarm**             | Schwarm                 |
+| **Target Lure**       | Magiemagnet             |
+| **Telekinesis**       | Telekinese              |
+| **Telepathy**         | Telepathie              |
+| **Teleport**          | Teleportieren           |
+| **Thicket**           | Dickicht                |
+| **Time Control**      | Zeitkontrolle           |
+| **True Sight**        | Wahrer Blick            |
+| **Upwell**            | Quelle                  |
+| **Vision**            | Trugbild                |
+| **Visual Illusion**   | Optische Illusion       |
+| **Ward**              | Schutzkreis             |
+| **Web**               | Netz                    |
+| **Widget**            | Dingsbums               |
+| **Wizard Mark**       | Magisches Zeichen       |
+| **X-Ray Vision**      | Röntgenblick            |
+
