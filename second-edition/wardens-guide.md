@@ -1,15 +1,17 @@
 ---
 layout: default
-title: Warden's Guide
-parent: Second Edition
+title: Wächterleitfaden
+parent: Zweite Ausgabe
 has_children: true
 nav_order: 3
 has_toc: false
 ---
 
-# Warden's Guide
+# Wächterleitfaden
 
-The Warden’s Guide includes tools, tables, and advice for running Cairn, with procedures to generate content that fits into the Vald setting or any fantasy world of your imagining. The following chapters offer resources and detailed instructions for creating immersive adventures, with an emphasis on dynamic gameplay and rich worldbuilding. It is our hope that with these pages anyone can craft unique, challenging experiences that engage and captivate players.
+## Handbuch für Spielleitungen
+
+Der Wächterleitfaden beinhaltet Werkzeuge, Tabellen und Tipps um Cairn zu leiten und um Inhalte für die Spielwelt des Vald oder andere Fantasywelten zu generieren. Die folgenden Kapitel bieten Ressourcen und detaillierte Anleitungen um immersive Abenteuer zu erschaffen, mit Fokus auf dynamisches Spiel und lebhafte Welten. Wir hoffen, dass dieser Leitfaden dazu beiträgt, einzigartige und herrausfordernde Erlebnisse zu erschaffen, welche die Spielenden fesseln und faszinieren.
 
 * * *
 
