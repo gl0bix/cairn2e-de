@@ -266,3 +266,25 @@ nav_order: 7
 | Vald                     | Vald                   |
 | White Raven, the         | Weiße Rabe, der        |
 
+| en             | de              |
+| -------------- | --------------- |
+| Aurifex        | Aurifex         |
+| Barber-Surgeon | Feldscher       |
+| Beast Handler  | Bestienbändiger |
+| Bonekeeper     | Knochenhüter    |
+| Cutpurse       | Taschendieb     |
+| Fieldwarden    | Feldwache       |
+| Fletchwind     | Fiederwind      |
+| Foundling      | Findelkind      |
+| Fungal Forager | Stöberling      |
+| Greenwise      | Grünfinger      |
+| Half-Witch     | Halb-Hexe       |
+| Hexenbane      | Fluchbrecher    |
+| Jongleur       | Narr            |
+| Kettlewright   | Kesselflicker   |
+| Marchguard     | Markwache       |
+| Mountebank     | Scharlatan      |
+| Outrider       | Kundschafter    |
+| Prowler        | Vagabund        |
+| Rill Runner    | Bachläufer      |
+| Scrivener      | Schriftmeister  |
