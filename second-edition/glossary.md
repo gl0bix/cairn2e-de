@@ -8,8 +8,7 @@ nav_order: 7
 # Glossar
 
 ## Player's Guide
-
-| **en**         | **de**              |
+| en             | de                  |
 | -------------- | ------------------- |
 | Aurifex        | Aurifex             |
 | Barber-Surgeon | Feldscher           |
@@ -40,7 +39,7 @@ nav_order: 7
 ## Warden's Guide
 
 ### Seeds
-| **en**                       | **de**                |
+| en                       | de                |
 | ------------------------ | ----------------- |
 | adventages               | Ressourcen        |
 | agenda                   | Agenda            |
@@ -59,7 +58,7 @@ nav_order: 7
 
 ### Bestiary
 
-| **en**            | **de**                |
+| en                | de                    |
 | ----------------- | --------------------- |
 | Acolyte           | Kultist               |
 | Aranea            | Aranea                |
@@ -147,7 +146,7 @@ nav_order: 7
 | Zombie            | Zombie                |
 
 ### Spellbooks
-| **en**                | **de**              |
+| **en**                | **de**                  |
 | :-------------------- | :---------------------- |
 | **Adhere**            | Kleber                  |
 | **Anchor**            | Drahtseil               |
@@ -249,4 +248,21 @@ nav_order: 7
 | **Widget**            | Dingsbums               |
 | **Wizard Mark**       | Magisches Zeichen       |
 | **X-Ray Vision**      | Röntgenblick            |
+
+## Setting of Vald
+| en                       | de                     |
+| ------------------------ | ---------------------- |
+| Constable                | Wachtmeister           |
+| Five Pointed Star, the   | Fünfzackige Stern, der |
+| Flock, the (White Raven) | Schar, die             |
+| Hearttree                | Herzbaum               |
+| Heartseed                | Herzsamen              |
+| House of Burgeeses       | Bürgerliche Rat, der   |
+| Marchguard               | Markgarde              |
+| Order of Nine            | Orden der Neun         |
+| Revee                    | Vogt                   |
+| Roots                    | Wurzelreich            |
+| Tideborn                 | Gezeitenkinder         |
+| Vald                     | Vald                   |
+| White Raven, the         | Weiße Rabe, der        |
 
