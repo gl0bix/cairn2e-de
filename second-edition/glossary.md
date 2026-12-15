@@ -41,17 +41,18 @@ nav_order: 7
 ### Seeds
 | en                       | de                |
 | ------------------------ | ----------------- |
-| adventages               | Ressourcen        |
+| adventages               | Vorteile          |
 | agenda                   | Agenda            |
 | agents                   | Vertreter         |
 | easy (terrain)           | leicht            |
 | factions                 | Fraktionen        |
 | goals                    | Ziele             |
 | landmarks                | Landmarken        |
-| obstacles (factions)     | Probleme          |
+| obstacles (factions)     | Hindernisse       |
 | realm                    | Land              |
 | regions                  | Region            |
 | perilous (terrain)       | gefährlich        |
+| people                   | Einwohner         |
 | points of interest (POI) | Schauplätze (SP)  |
 | seed                     | Saat, Samen, Keim |
 | though (terrain)         | schwierig         |
@@ -265,26 +266,3 @@ nav_order: 7
 | Tideborn                 | Gezeitenkinder         |
 | Vald                     | Vald                   |
 | White Raven, the         | Weiße Rabe, der        |
-
-| en             | de              |
-| -------------- | --------------- |
-| Aurifex        | Aurifex         |
-| Barber-Surgeon | Feldscher       |
-| Beast Handler  | Bestienbändiger |
-| Bonekeeper     | Knochenhüter    |
-| Cutpurse       | Taschendieb     |
-| Fieldwarden    | Feldwache       |
-| Fletchwind     | Fiederwind      |
-| Foundling      | Findelkind      |
-| Fungal Forager | Stöberling      |
-| Greenwise      | Grünfinger      |
-| Half-Witch     | Halb-Hexe       |
-| Hexenbane      | Fluchbrecher    |
-| Jongleur       | Narr            |
-| Kettlewright   | Kesselflicker   |
-| Marchguard     | Markwache       |
-| Mountebank     | Scharlatan      |
-| Outrider       | Kundschafter    |
-| Prowler        | Vagabund        |
-| Rill Runner    | Bachläufer      |
-| Scrivener      | Schriftmeister  |
