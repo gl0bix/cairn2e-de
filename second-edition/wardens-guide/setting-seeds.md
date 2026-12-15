@@ -1,657 +1,652 @@
 ---
 layout: default
-title: Setting Seeds
-parent: Warden's Guide 
-grand_parent: Second Edition
+title: Die Saat ausbringen
+parent: Wächterleitfaden 
+grand_parent: Zweite Ausgabe
 ---
 
-# Setting Seeds
+# Die Saat ausbringen
 
-## Overview
+## Überblick
 
-The following procedure is designed to help create the _seed_ of a setting: the unique topography, natural features, people, and paths that an adventuring party may encounter as they travel throughout a region. We'll start by developing the people that live there, their ambitions and resources, and the factions that affect them. Then we'll generate the terrain of your region, followed by its various points of interest, landmarks, roads, trails, and so on. As with any other rule, if you don't like a table result, roll again or tweak as desired!
+Die folgenden Anleitungen sind dazu gedacht, die *Saat* einer Spielwelt auszubringen: d.h.  die einzigartige Landschaft, Umwelt, Einheimische und Umstände in die eine Abenteurergruppe geraten kann, während sie die Region durchstreift. Wir beginnen damit, die Einwohner zu definieren - ihre Ziele, Ressourcen und welche Fraktionen sie beeinflussen. Danach entwickeln wir die Landschaft der Region, gefolgt den Schauplätzen, Landmarken, Straßen, Pfaden, usw. Und immer gilt: bist du mit einem Tabelleneintrag unzufrieden, würfle erneut oder passe ihn an!
 
-## Example
+## Beispiel
 
-Before you begin please check out this example (click on it):
+Bevor du anfängst, sieh dir dieses Beispiel an (draufklicken): 
 
 [![Click Me!](/img/2e/setting-seed-example.webp "Click to embiggen"){:height="60%" width="60%"}](/img/2e/setting-seed-example.webp)
 
-## The Realm
+<!-->TODO: alter image </> 
 
-A **Realm** is a general term for a related collection of regions, potentially encompassing hundreds of places for the player characters to visit and interact with.
+## Das Land
 
-### Materials Required
+**Land** ist der übergeordnete Begriff für eine Ansammlung von Regionen und beinhaltet wahrscheinlich hunderte Schauplätze, mit denen die Spielenden interagieren können.
 
-- A sheet of paper and a notebook. Letter/A4 is OK, but the larger the better. Going forward, we will refer to the sheet of paper as the **map**.
-- Pencils and erasers. Colored pencils if you want to make it pretty or want to indicate terrain with color.
-- At least one d6 and one d20, but 6d6 and 2d20 would be ideal.
+### Benötigtes Spielmaterial
 
-## Theme
+- Ein Blatt Papier. A4 ist ok, aber größer ist besser. Das wird die **Karte**.
+- Bleistift und Radiergummi. Buntstifte für Hervorhebung der Landschaft oder Dekoration.
+- Mindestens einen W6 und W20, aber 6W6 und 2W20 wären praktisch.
 
-### People
+## Thema
 
-The most important aspect of a region is its _people_: their character, ambitions, and the resources that tie them to this land. Roll on the [Culture](#culture) and [Resources](#resources) tables, then note the results in your notebook.    
+### Einwohner
 
-#### Culture
+Der wichtigste Aspekt einer Region sind ihre *Einwohner*: ihre Lebensart, ihre Ziele und die Ressourcen, die ihnen das Land bietet. Würfle auf den [Kultur-](#Kultur) und [Ressourcen](#Ressourcen)tabellen und notiere dir die Ergebnisse.
 
-Roll 1d20 for each column and combine the results.
+#### Kultur
 
-| **d20** | **Character** | **Ambition**    |
-| :------- | :------------- | :--------------- |
-| **1**   | Altruistic    | Bounty          |
-| **2**   | Artistic      | Conquest        |
-| **3**   | Curious       | Control         |
-| **4**   | Devious       | Conversion      |
-| **5**   | Enlightened   | Division        |
-| **6**   | Hardy         | Dominance       |
-| **7**   | Harmonious    | Exploration     |
-| **8**   | Inventive     | Fealty          |
-| **9**   | Mercantile    | Independence    |
-| **10**  | Nomadic       | Knowledge       |
-| **11**  | Reclusive     | Natural Harmony |
-| **12**  | Religious     | Peace           |
-| **13**  | Resilient     | Power           |
-| **14**  | Scholarly     | Purity          |
-| **15**  | Stoic         | Recognition     |
-| **16**  | Struggling    | Return          |
-| **17**  | Traditional   | Security        |
-| **18**  | War-like      | Stability       |
-| **19**  | Wealthy       | Unification     |
-| **20**  | Xenophobic    | Wealth          |
+Würfle 1W20 für jede Spalte und kombiniere die Ergebnisse.
+| **W20** | **Lebensart**    | **Ziele**               |
+| :------ | :--------------- | :---------------------- |
+| **1**   | Altruistisch     | Beute                   |
+| **2**   | Künstlerisch     | Eroberung               |
+| **3**   | Neugierig        | Kontrolle               |
+| **4**   | Hinterlistig     | Bekehrung               |
+| **5**   | Aufgeklärt       | Spaltung                |
+| **6**   | Zäh              | Dominanz                |
+| **7**   | Harmonisch       | Erkundung               |
+| **8**   | Erfinderisch     | Treue                   |
+| **9**   | Handel treibend  | Unabhängigkeit          |
+| **10**  | Nomadisch        | Wissen                  |
+| **11**  | Zurückgezogen    | Eins mit der Natur sein |
+| **12**  | Fromm            | Frieden                 |
+| **13**  | Resilient        | Macht                   |
+| **14**  | Gelehrt          | Reinheit                |
+| **15**  | Stoisch          | Anerkennung             |
+| **16**  | Notleidend       | Rückkehr                |
+| **17**  | Traditionell     | Sicherheit              |
+| **18**  | Kriegerisch      | Stabilität              |
+| **19**  | Wohlhabend       | Vereinigung             |
+| **20**  | Fremdenfeindlich | Wohlstand               |
 
-#### Resources
+#### Ressourcen
 
-Roll 1d20 for each column and combine the results.
+Würfle 1W20 für jede Spalte und kombiniere die Ergebnisse.
+| **W20** | **Überfluss**       | **Mangel**          |
+| :------ | :------------------ | :------------------ |
+| **1**   | Nahrung             | Nahrung             |
+| **2**   | Brennmaterial       | Brennmaterial       |
+| **3**   | Edelsteine          | Edelsteine          |
+| **4**   | Kräuter             | Kräuter             |
+| **5**   | Pferde              | Pferde              |
+| **6**   | Wissen              | Wissen              |
+| **7**   | Land                | Land                |
+| **8**   | Vieh                | Vieh                |
+| **9**   | Medizin             | Medizin             |
+| **10**  | Erz                 | Erz                 |
+| **11**  | Fähige Arbeitskraft | Fähige Arbeitskraft |
+| **12**  | Gewürze             | Gewürze             |
+| **13**  | Gestein             | Gestein             |
+| **14**  | Stoffe              | Stoffe              |
+| **15**  | Werkzeug            | Werkzeug            |
+| **16**  | Handelsgüter        | Handelsgüter        |
+| **17**  | Fahrzeuge           | Fahrzeuge           |
+| **18**  | Wasser              | Wasser              |
+| **19**  | Waffen              | Waffen              |
+| **20**  | Holz                | Holz                |
 
-| **d20** | **Abundance** | **Scarcity**  |
-| :------- | :------------- | :------------- |
-| **1**   | Food          | Food          |
-| **2**   | Fuel          | Fuel          |
-| **3**   | Gemstones     | Gemstones     |
-| **4**   | Herbs         | Herbs         |
-| **5**   | Horses        | Horses        |
-| **6**   | Knowledge     | Knowledge     |
-| **7**   | Land          | Land          |
-| **8**   | Livestock     | Livestock     |
-| **9**   | Medicine      | Medicine      |
-| **10**  | Ore           | Ore           |
-| **11**  | Skilled Labor | Skilled Labor |
-| **12**  | Spices        | Spices        |
-| **13**  | Stone         | Stone         |
-| **14**  | Textiles      | Textiles      |
-| **15**  | Tools         | Tools         |
-| **16**  | Trade Goods   | Trade Goods   |
-| **17**  | Vessels       | Vessels       |
-| **18**  | Water         | Water         |
-| **19**  | Weapons       | Weapons       |
-| **20**  | Wood          | Wood          |
+### Fraktionen
 
-### Factions
+Eine Region wird üblicherweise von einer oder mehr Fraktionen dominiert, jede mit ihren eigenen **Vorteilen**, einer **Agenda** und **Hindernissen**. Jede Fraktion sollte außerdem einen oder mehrere **Vertreter** haben, welche die Agenda voranbringen sollen. Kleinere Regionen mit wenigen Schauplätzen, sollten 1-2 Fraktionen haben, größere Regionen 5-6.
 
-A region is typically dominated by one or more factions, each with their own unique **Advantages**, **Agenda**, and **Obstacles**. Each faction should also have one or more representatives, or **Agents**, tasked with helping complete their agenda. Smaller regions with fewer POIs should have 1-2 factions, while larger regions could have as many as 5-6 factions. 
+Vertreter sind meist verantwortlich dafür, ein oder mehrere Ziele für die Agenda der Fraktion zu erfüllen. Besonders große Fraktionen haben eventuell mehrere Vertreter, zuständig für jeweils ein spezielles Ziel. Vertreter mögen auch persönliche Ziele verfolgen, die von der Agenda der Fraktion abweichen - ein Umstand den die SC zu ihrem Vorteil nutzen können.
 
-Agents are often in charge of completing one or more of the goals of the Agenda of a faction. Particularly large factions may have additional agents, each in charge of a distinct goal. Agents may have personal motivations that differ from the faction's main agenda, a fact that canny PCs can exploit for their own gain.
+#### Vorteile
 
-#### Advantages
-
-Factions possess advantages that assist them in accomplishing their agenda. Advantages reflect a faction's influence, materials, wealth, and other unique features. Factions leverage their advantages as much as possible when trying to achieve their goals, and at the same time continually work to acquire _more_ advantages.
-
-#### Agendas
-
-Factions will work to complete their agendas independently, enlisting the help of PCs only when that would strengthen their agenda. Agendas are defined by a series of 3-5 goals that build toward a clear objective. Goals are _progressive_, building on the previous successes (or failures) of earlier goals. 
-
-Goals should focus on acquiring a distinct advantage in order to proceed to the next goal. At least one goal should deal with the faction's primary obstacle. This may be the first goal, or the last. All agendas have at least one obstacle that stands in the way of their completion. Additional obstacles can arise through faction Actions (see below) or through developments in the fiction. 
-
-Completing a faction's agendas should be a significant event, potentially changing the political or natural landscape of a region.
-
-> The region map should continually reflect the impact of factions as they work on completing their agendas and acquiring more advantages.
-
-#### Creating factions
-
-Roll one or more times on the [Faction Types](#faction-types), [Faction Traits](#faction-traits), [Faction Advantages](#faction-advantages) and [Faction Agendas](#faction-agendas) tables.
-
-#### Faction Types
-
-Roll 1d20 for each column and combine the results.
-
-| **d20** | **Type**        | **Agent**   |
-| :------- | :--------------- | :----------- |
-| **1**   | Artisans        | Academic    |
-| **2**   | Commoners       | Assassin    |
-| **3**   | Criminals       | Blacksmith  |
-| **4**   | Cultists        | Farmer      |
-| **5**   | Exiles          | General     |
-| **6**   | Explorers       | Gravedigger |
-| **7**   | Industrialists  | Guard       |
-| **8**   | Merchants       | Healer      |
-| **9**   | Military        | Jailer      |
-| **10**  | Nobles          | Laborer     |
-| **11**  | Nomads          | Lord        |
-| **12**  | Pilgrims        | Merchant    |
-| **13**  | Protectors      | Monk        |
-| **14**  | Religious       | Mystic      |
-| **15**  | Revolutionaries | Outlander   |
-| **16**  | Rulers          | Peddler     |
-| **17**  | Scholars        | Politician  |
-| **18**  | Settlers        | Spy         |
-| **19**  | Spies           | Thief       |
-| **20**  | Tribe           | Thug        |
-
-#### Faction Traits
-
-Roll 1d20 for each column and combine the results.
-
-| **d20** | **Trait 1**   | **Trait 2**   |
-| :------- | :------------- | :------------- |
-| **1**   | Cautious      | Adaptable     |
-| **2**   | Connected     | Bankrupt      |
-| **3**   | Decadent      | Brutal        |
-| **4**   | Disciplined   | Collaborative |
-| **5**   | Discreet      | Corrupt       |
-| **6**   | Dogmatic      | Craven        |
-| **7**   | Enigmatic     | Cruel         |
-| **8**   | Fierce        | Cunning       |
-| **9**   | Incorruptible | Cynical       |
-| **10**  | Intellectual  | Deceptive     |
-| **11**  | Judicious     | Generous      |
-| **12**  | Keen          | Incompetent   |
-| **13**  | Loyal         | Manipulative  |
-| **14**  | Meticulous    | Mercurial     |
-| **15**  | Popular       | Repressed     |
-| **16**  | Pragmatic     | Ruthless      |
-| **17**  | Resourceful   | Selfish       |
-| **18**  | Secretive     | Stealthy      |
-| **19**  | Shrewd        | Threatened    |
-| **20**  | Tenacious     | Xenophobic    |
-
-#### Faction Advantages
-
-Roll 1d20 to determine the number of advantages the faction has, then roll 1d20 again for each of the corresponding advantages. For example, if a result of “2” was received from the “# of Advantages” column, you would roll on the “Type” column twice, noting each result. Reroll repeated results.
-
-| **d20** | **# of Advantages** | **Advantage**  |
-| :------- | :------------------- | :-------------- |
-| **1**   | 1                   | Alliances      |
-| **2**   | 1                   | Anonymity      |
-| **3**   | 1                   | Apparatus      |
-| **4**   | 1                   | Beliefs        |
-| **5**   | 1                   | Charisma       |
-| **6**   | 1                   | Conviction     |
-| **7**   | 1                   | Fealty         |
-| **8**   | 2                   | Force          |
-| **9**   | 2                   | Information    |
-| **10**  | 2                   | Lineage        |
-| **11**  | 2                   | Magic          |
-| **12**  | 2                   | Members        |
-| **13**  | 3                   | Popularity     |
-| **14**  | 3                   | Position       |
-| **15**  | 3                   | Renown         |
-| **16**  | 3                   | Resources      |
-| **17**  | 3                   | Ruthlessness   |
-| **18**  | 4                   | Specialization |
-| **19**  | 4                   | Subterfuge     |
-| **20**  | 4                   | Wealth         |
-
-#### Faction Agendas
-
-Roll 1d20 for each column and combine the results.
-
-| **d20** | **Agenda**                 | **Obstacle**                                            |
-| :------- | :-------------------------- | :------------------------------------------------------- |
-| **1**   | Ascend to a Higher Plane   | A geographic barrier or impassable terrain.             |
-| **2**   | Collect Artifacts          | A key piece of information must first be discovered.    |
-| **3**   | Cultivate a Rare Resource  | A particular object or Relic is required.               |
-| **4**   | Defend Something           | A powerful figure or foe must be eliminated.            |
-| **5**   | Destroy Something          | A rare but necessary resource must first be acquired.   |
-| **6**   | Dominate Others            | A serious debt forces the faction to make dire choices. |
-| **7**   | Enrich Themselves          | A well-known prophecy predicts imminent failure.        |
-| **8**   | Establish a Colony         | An alliance with an enemy must first be brokered.       |
-| **9**   | Establish a New Order      | An internal schism threatens to tear the faction apart. |
-| **10**  | Explore Uncharted Lands    | Another faction has the same goal.                      |
-| **11**  | Forge an Alliance          | Another faction stands in opposition.                   |
-| **12**  | Infiltrate Another Faction | Commoners stand openly in opposition.                   |
-| **13**  | Preserve the Status Quo    | Considerable capital is required.                       |
-| **14**  | Protect a Secret           | Contravenes an established code, with a heavy penalty.  |
-| **15**  | Purge the Land             | Hindered by cultural taboos.                            |
-| **16**  | Reveal a Secret            | Many must die, either as a necessity or consequence.    |
-| **17**  | Revenge                    | Must be carried out at a rare or exact moment.          |
-| **18**  | Revive a Former Power      | Must be carried out in absolute secrecy.                |
-| **19**  | Seek New Leadership        | Requires a specialist of an uncommon sort.              |
-| **20**  | Spread a Belief            | The outcome would lead to unavoidable war.              |
-
-#### Example Faction
-
-#### Type
-
-- **Academics**: _Royal Cartographer's Guild_. Respected and feared, even by the royal family. 
-
-### Advantages
-
-- **Apparatus**: A _Map of the Dead_. Legend tells that the map reveals a Gate to the land of the dead.  
-- **Renown**: None would dare defy the _Guild_ publicly. Their voice carries great weight in the Cities.
-
-### Agents
-
-- Horatia Confi, first of her order. Recovered the _Map of the Dead_ for the _Guild_. WIL 15.  
+Fraktionen haben Vorteile, die ihrer Agenda dienlich sind. Darunter zählen der Einfluss, den eine Fraktion hat, Rohstoffe, Reichtum und andere einzigartige Aspekte. Fraktionen spielen ihre Vorteile so gut wie möglich aus, um ihre Ziele zu erreichen und gleichzeitig *mehr* Vorteile zu erlangen.
 
 #### Agenda
 
-- Hire a skilled party to escort Horatia to a location written on the map.
-- Travel through the lands of the dead in search of the _Order_'s original founder.
-- Bring the founder back to the Cities. Overthrow the ruler of the Realm.
+Fraktionen verfolgen ihre Agenda selbstständig und rekrutieren SC nur, wenn es ihnen einen Vorteil bringt.
+Eine Agenda ist durch 3-5 Ziele definiert, die einen gemeinsamen Zweck verfolgen. Ziele bauen aufeinander auf, abhängig vom Erfolg (oder Misserfolg) vorheriger Ziele.
 
-#### Obstacle
+Ziele sollten dazu dienen, bestimmte Vorteile zu erlangen, die für das Erreichen des nächsten Ziels relevant sind. Mindestens ein Ziel sollte das primäre Hindernis der Fraktion behandeln. Das kann das erste oder letzte Ziel sein. Jede Agenda hat mindestens ein Hindernis, welches ihrer Umsetzung im Wege steht. Weitere Hindernisse können durch die Aktionen anderer Fraktionen oder Ereignisse in der Spielwelt auftreten.
 
-The _Guild_ has been warned that a well-placed operative moves within their ranks.
+Die Erfüllung einer Agenda sollte ein einschneidendes Ereignis sein, welches die politische oder natürliche Landschaft einer Region mitunter maßgeblich verändert.
 
-#### Faction Rules
+ > Die Karte der Region sollte den Einfluss von Fraktionen widerspiegeln, während diese ihre Agenda voranbringen und Vorteile ausbauen.
 
-- By default, factions operate independent of the player character's actions. If the PCs do nothing, the faction should still act to achieve their aims.
-- The **Warden** should rely on the fiction to determine whether a faction is positioned to advance their agenda. 
-- Some goals may be time-sensitive or depend on explicit circumstances. Other times it might be more appropriate to introduce a new goal after a major event, alliance, or friction between one or more factions, etc.
-- Whenever a faction is positioned to advance a goal in their agenda, roll a **d6** on the [Faction Actions](#faction-actions) table. 
-- If two factions are _opposed_, the faction _most at risk_ makes a WIL save, using the score of its highest-ranking agent. On a fail, the faction does not roll on the Faction Actions table at this time.
 
-#### Faction Actions
+#### Fraktionen erschaffen
 
-| **d6** | **Consequence**   | **Impact**                                                      |
-| :------ | :----------------- | :--------------------------------------------------------------- |
-| **1**  | **Failure**       | A new **Obstacle** is introduced, and an **Advantage** is lost. |
-| **2**  | **Setback**       | An **Advantage** is lost.                                       |
-| **3**  | **Status Quo**    | Nothing is gained, but nothing is lost.                         |
-| **4**  | **Mixed Success** | A **goal** is achieved,  but an **Advantage** is lost.          |
-| **5**  | **Success**       | A **goal** is achieved, and no **Advantages** are lost.         |
-| **6**  | **Major Success** | A **goal** is achieved, and a new **Advantage** is found.       |
+Würfle einmal oder mehrfach auf den Tabellen für [Fraktionstyp](#Fraktionstypen), [Fraktionsmerkmalen](#Fraktionsmerkmale), [Fraktionsvorteile](#Fraktionsvorteile) und [Fraktionsagenden](#Fraktionsagenden).
 
-> The actions of the PCs can always overrule the necessity for a **faction** action, or in some cases shift the outcome of the roll in a favorable or unfavorable direction. 
 
-### Topography
+#### Fraktionstypen
 
-A region's terrain and natural features are an essential part of any map, affecting the local history, resources, settlements, culture, and more.
+Würfle 1W20 für jede Spalte und kombiniere die Ergebnisse.
+| **W20** | **Typ**       | **Vertreter**   |
+| :------ | :------------ | :-------------- |
+| **1**   | Künstler      | Akademiker      |
+| **2**   | Gemeine       | Assassine       |
+| **3**   | Kriminelle    | Schmied         |
+| **4**   | Kultisten     | Bauer           |
+| **5**   | Exilanten     | General         |
+| **6**   | Erforscher    | Totengräber     |
+| **7**   | Industrielle  | Wache           |
+| **8**   | Händler       | Heiler          |
+| **9**   | Militär       | Gefängniswärter |
+| **10**  | Adel          | Arbeiter        |
+| **11**  | Nomaden       | Fürst           |
+| **12**  | Pilger        | Krämer          |
+| **13**  | Hüter         | Mönch           |
+| **14**  | Klerus        | Mystiker        |
+| **15**  | Revolutionäre | Fremder         |
+| **16**  | Herrscher     | Hausierer       |
+| **17**  | Gelehrte      | Politiker       |
+| **18**  | Siedler       | Spionin         |
+| **19**  | Spione        | Dieb            |
+| **20**  | Stamm         | Schläger        |
 
-#### Landmarks 
+#### Fraktionsmerkmale
 
-**Landmarks** are unique, visible POIs that can also be used as geographic reference points: towers, mountains, tall buildings, and so on. They help orient travelers around the map, and are _especially_ visible from areas with higher elevation or a clear viewpoint. Landmarks are _represented on the map by a triangle_.
+Würfle 1W20 für jede Spalte und kombiniere die Ergebnisse.
+| **W20** | **Merkmal 1** | **Merkmal 2**    |
+| :------ | :------------ | :--------------- |
+| **1**   | Vorsichtig    | Anpassungsfähig  |
+| **2**   | Beziehungen   | Bankrott         |
+| **3**   | Dekadent      | Brutal           |
+| **4**   | Diszipliniert | Gemeinschaftlich |
+| **5**   | Diskret       | Korrupt          |
+| **6**   | Dogmatisch    | Feige            |
+| **7**   | Rätselhaft    | Grausam          |
+| **8**   | Erbittert     | Gerissen         |
+| **9**   | Unbestechlich | Zynisch          |
+| **10**  | Intellektuell | Trügerisch       |
+| **11**  | Umsichtig     | Großzügig        |
+| **12**  | Eifrig        | Unfähig          |
+| **13**  | Loyal         | Manipulativ      |
+| **14**  | Akribisch     | Sprunghaft       |
+| **15**  | Beliebt       | Unterdrückt      |
+| **16**  | Pragmatisch   | Rücksichtslos    |
+| **17**  | Findig        | Selbstsüchtig    |
+| **18**  | Verschworen   | Verstohlen       |
+| **19**  | Gerissen      | Bedroht          |
+| **20**  | Hartnäckig    | Fremdenfeindlich |
 
-#### Draw Terrain
+#### Fraktionsvorteile
 
-1. Roll **1d6**, then roll an amount of dice equal to that number on the map. Collect any dice that roll off the page and set them aside.
-2. Note the face-up result for each die, then use the [Terrain Die Drop Table](#terrain-die-drop-table) to mark the terrain type on the map. For example, a die showing a 4 would indicate Tough terrain.
-3. Draw long, curvy lines across the page, carving up the map around each die.
-4. Roll on the appropriate table for each result, writing the terrain and landmark results on the map.
-  - Replace the die with a triangle, writing the landmark result on the map.
-  - Roll any dice that fell off the map page, repeating the last step until none remain.
-  - If there are any empty spaces in need of terrain, roll a die anywhere you like and use the face-up result as before.
+Würfle 1W20 für die Anzahl der Vorteile, die eine Fraktion zur Verfügung hat, dann einen weiteren W20 für die jeweiligen Vorteile.
+Würfelst du z.B. als Ergebnis "2" aus der Spalte "# Vorteile", würfelst du zweimal auf die Spalte "Vorteile" und notierst jedes Ergebnis. Würfle bei Dopplungen erneut.
+| **W20** | **# Vorteile** | **Vorteil**         |
+| :------ | :------------- | :------------------ |
+| **1**   | 1              | Verbündete          |
+| **2**   | 1              | Anonymität          |
+| **3**   | 1              | Werkzeuge           |
+| **4**   | 1              | Glaube              |
+| **5**   | 1              | Charisma            |
+| **6**   | 1              | Überzeugungen       |
+| **7**   | 1              | Treue               |
+| **8**   | 2              | Gewalt              |
+| **9**   | 2              | Informationen       |
+| **10**  | 2              | Abstammung          |
+| **11**  | 2              | Magie               |
+| **12**  | 2              | Mitgliederstärke    |
+| **13**  | 3              | Beliebtheit         |
+| **14**  | 3              | Rang                |
+| **15**  | 3              | Ruhm                |
+| **16**  | 3              | Rohstoffe           |
+| **17**  | 3              | Rücksichtslosigkeit |
+| **18**  | 4              | Spezialisierung     |
+| **19**  | 4              | Täuschung           |
+| **20**  | 4              | Reichtum            |
 
-### Terrain Die Drop Table
+#### Fraktionsagenden
 
-| **d6**  | **Difficulty** |
-| :------- | :-------------- |
-| **1-3** | Easy           |
-| **4-5** | Tough          |
-| **6**   | Perilous       |
+Würfle 1W20 für jede Spalte und kombiniere die Ergebnisse.
+| **W20** | **Agenda**                          | **Hindernis**                                                            |
+| :------ | :---------------------------------- | :----------------------------------------------------------------------- |
+| **1**   | Eine höhere Daseinsebene erreichen  | Eine natürliche Barriere oder undurchdringliche Landschaft               |
+| **2**   | Artefakte sammeln                   | Zuerst wird eine bestimmte Information benötigt                          |
+| **3**   | Einen seltenen Rohstoff erschließen | Ein bestimmter Gegenstand oder ein Relikt wird benötigt                  |
+| **4**   | Etwas verteidigen                   | Eine mächtige Person oder ein Feind muss überwunden werden               |
+| **5**   | Etwas zerstören                     | Eine seltene Ressource wird benötigt                                     |
+| **6**   | Andere beherrschen                  | Hohe Schulden treiben die Fraktion zu verzweifelten Maßbahmen            |
+| **7**   | Sich selbst bereichern              | Eine bekannte Prophezeiung sagt unausweichliches Scheitern voraus        |
+| **8**   | Eine Kolonie etablieren             | Zuerst muss ein Abkommen mit einem Feind geschlossen werden              |
+| **9**   | Eine neue Ordnung schaffen          | Interne Spaltung droht die Fraktion zu zerreißen                         |
+| **10**  | Unerforschte Lande erkunden         | Eine andere Fraktion hat dasselbe Ziel                                   |
+| **11**  | Ein Bündnis schmieden               | Eine andere Fraktion arbeitet dagegen an                                 |
+| **12**  | Eine andere Fraktion unterwandern   | Das gemeine Volk steht dem im Weg                                        |
+| **13**  | Den Status Quo bewahren             | Große Geldmengen sind vonnöten                                           |
+| **14**  | Ein Geheimnis wahren                | Verstößt gegen ein bestehendes Gesetz und wird mit hoher Strafe geahndet |
+| **15**  | Ein Land säubern                    | Läuft kulturellen Sitten zuwider                                         |
+| **16**  | Ein Geheimnis aufdecken             | Viele werden sterben, notwendig oder als Nebeneffekt                     |
+| **17**  | Vergeltung                          | Es muss ein genauer Zeitpunkt abgepasst werden                           |
+| **18**  | Eine alte Macht wieder etablieren   | Erfordert absolute Geheimhaltung                                         |
+| **19**  | Eine neue Führung aufstellen        | Benötigt Fachkenntnis die schwer zu finden ist                           |
+| **20**  | Einen Glauben verbreiten            | Das Ergebnis führt unweigerlich zum Krieg                                |
 
-### Easy
-
-Roll 1d20 for each column and combine the results.
-
-| **d20** | **Terrain** | **Landmark**       |
-| :------- | :----------- | :------------------ |
-| **1**   | Bluffs      | Broken Sundial     |
-| **2**   | Dells       | Circle of Menhirs  |
-| **3**   | Farmlands   | Circular Maze      |
-| **4**   | Fells       | Cloud Stairway     |
-| **5**   | Foothills   | Dead Aqueduct      |
-| **6**   | Glens       | Enormous Footprint |
-| **7**   | Grasslands  | Fallen Column      |
-| **8**   | Gulleys     | False Oasis        |
-| **9**   | Heaths      | Giant's Throne     |
-| **10**  | Lowlands    | Glittering Cascade |
-| **11**  | Meadows     | Golden Bridge      |
-| **12**  | Moors       | Great Stone Face   |
-| **13**  | Pampas      | Great Waterwheel   |
-| **14**  | Pastures    | Heart Tree         |
-| **15**  | Plains      | Opaque Lake        |
-| **16**  | Plateaus    | Petrified Forest   |
-| **17**  | Prairies    | Pit of Cold Fire   |
-| **18**  | Savannas    | Silver Face        |
-| **19**  | Steppes     | Sinkhole           |
-| **20**  | Valleys     | Titanic Gate       |
-
-### Tough
-
-Roll 1d20 for each column and combine the results.
-
-| **d20** | **Terrain** | **Landmark**        |
-| :------- | :----------- | :------------------- |
-| **1**   | Barrens     | Algae Falls         |
-| **2**   | Canyons     | Basalt Columns      |
-| **3**   | Chaparral   | Behemoth Graveyard  |
-| **4**   | Coral Reefs | Canyon Bridge       |
-| **5**   | Deserts     | Cinder Cones        |
-| **6**   | Dunes       | Flame Pits          |
-| **7**   | Estuaries   | Forest of Arrows    |
-| **8**   | Fens        | Frozen Waterfall    |
-| **9**   | Forests     | Fungal Forest       |
-| **10**  | Heathlands  | Half-Buried Ark     |
-| **11**  | Hills       | Hanging Valley      |
-| **12**  | Mangroves   | Inverted Lighthouse |
-| **13**  | Marshlands  | Leviathan Bones     |
-| **14**  | Moorlands   | Massive Crater      |
-| **15**  | Rainforests | Massive Dung Ball   |
-| **16**  | Scrublands  | Salt Flat Mirrors   |
-| **17**  | Taiga       | Shrouded Ziggurat   |
-| **18**  | Thickets    | Stalagmite Forest   |
-| **19**  | Tundra      | Sunken Colossus     |
-| **20**  | Woodlands   | Titan's Table       |
-
-### Perilous
-
-Roll 1d20 for each column and combine the results.
-
-| **d20** | **Terrain**    | **Landmark**        |
-| :------- | :-------------- | :------------------- |
-| **1**   | Alpine Meadows | Active Volcano      |
-| **2**   | Bogs           | Ammonia Caves       |
-| **3**   | Boulders       | Bone Mountain       |
-| **4**   | Caverns        | Crystalline Forest  |
-| **5**   | Cliffs         | Dome of Darkness    |
-| **6**   | Craters        | Enormous Hive       |
-| **7**   | Crevasses      | Floating Object     |
-| **8**   | Geysers        | Inactive Automaton  |
-| **9**   | Glaciers       | Land Scar           |
-| **10**  | Gorges         | Large Vents         |
-| **11**  | Hollows        | Magma Sculptures    |
-| **12**  | Ice Fields     | Man on the Mountain |
-| **13**  | Jungles        | Meteor Garden       |
-| **14**  | Lava Fields    | Obsidian Needle     |
-| **15**  | Mountains      | Reverse Waterfall   |
-| **16**  | Peatlands      | River of Sulfur     |
-| **17**  | Quagmires      | Siren Stones        |
-| **18**  | Ravine         | Sky-Root            |
-| **19**  | Swamps         | Titanic Ribcage     |
-| **20**  | Wastelands     | Weeping Bubble      |
-
-#### Rivers, Seas, and Lakes
-
-Every region should have some kind of water source. Otherwise, where would the locals get their drinking water or receive news from the rest of the realm? 
-- To create waterways, draw a wiggly line from the highest elevation point (e.g. Mountains) to the lowest (e.g. Grassways). 
-- If the river runs through terrain that is higher in elevation, it might terminate in a **lake**. If your map has a sea, it might terminate there. Otherwise, the river can continue on off the map page.
-
-### Weather
-
-The weather can have a great impact on the people, culture, and terrain of a region. It impacts what kinds of clothes the adventurers need to wear, what sorts of tools they'll have to bring, and how tough the journey might be. To determine the average weather of a region, roll on the [Seasonal Weather](#seasonal-weather) table once for each season. Optionally, you may also roll on the [Unusual Weather](#unusual-weather) table around particular landmarks or terrain.
-
-#### Seasonal Weather
-
-| **d6** | **Spring**       | **Summer**           | **Fall**          | **Winter**           |
-| :------ | :---------------- | :-------------------- | :----------------- | :-------------------- |
-| **1**  | Mild and sunny   | Hot and sunny        | Nice and breezy   | Mild and clear       |
-| **2**  | Nice and drizzly | Nice and cloudy      | Mild and windy    | Cool and windy       |
-| **3**  | Cool and breezy  | Mild and rainy       | Cool and foggy    | Cold and raining     |
-| **4**  | Mild and cloudy  | Cool and stormy      | Cold and cloudy   | Frigid and stormy    |
-| **5**  | Cold and windy   | Hot and humid        | Cool and rainy    | Freezing and snowing |
-| **6**  | Cold and rainy   | Sweltering and humid | Chilly and stormy | Freezing and hailing |
-
-#### Unusual Weather
-
-| **d20** | **Weather**                                                                                                 |
-| :------- | :----------------------------------------------------------------------------------------------------------- |
-| **1**   | An annual fog appears randomly, turning metallic surfaces to gold on contact.                               |
-| **2**   | An aurora that is visible even during the day.                                                              |
-| **3**   | Birds fly backwards, yet somehow still move forward.                                                        |
-| **4**   | Days are erratic. The Sun goes backwards for a time, then jumps forward as night rapidly sets in.           |
-| **5**   | Distant chimes instead of thunder. A smoky, sweet wind blows in from the West.                              |
-| **6**   | Enormous, fleshy eyes peer down from the skies, their pupils lighting up the night sky.                     |
-| **7**   | Flashes of movement in the periphery that always amount to nothing.                                         |
-| **8**   | Fog that fills the belly (no need for rations). Tomorrow, vomiting.                                         |
-| **9**   | Lakes and streams evaporate in minutes, filling storm clouds that drench the landscape.                     |
-| **10**  | Periodic rains of small aquatic creatures (tadpoles, frogs, small fish). No one knows where they come from. |
-| **11**  | Rainbows lack most of their colors and occasionally flicker. Raindrops fall in various colors.             |
-| **12**  | Rolling dust clouds that smell of cinnamon. The coughing lasts long after they've moved on.                 |
-| **13**  | Shadows disappear at random. Animals become more reluctant.                                                 |
-| **14**  | The air is thicker than usual, and breathing is difficult.                                                  |
-| **15**  | The clouds are shaped like faces. They appear to be laughing.                                               |
-| **16**  | The moon appears larger and softly hums at night.                                                           |
-| **17**  | The rain glows gently at night. It can be gathered, but the light eventually fades.                         |
-| **18**  | The stars rearrange themselves in intricate patterns, making navigation difficult.                          |
-| **19**  | The winds carry whispers. Some say they tell hints of the future.                                 |
-| **20**  | When it snows, the flakes are warm and dry.                                                                 |
-
-## Points of Interest
-
-Points of Interest on a map (or POIs) are generally divided into the following categories:  
-- **Heart**: The primary settlement in a region. It isn't necessarily the largest or most important place, but it should always be significant to the region's history and people. 
-- **Settlements**: Permanent, largely self-sufficient population centers, typically governed by a political body or faction. 
-- **Waypoints**: A safe place to refill supplies, get a good night's sleep, or get directions.
-- **Curiosities**: A wilderness locale of note, somewhere remarkable or strange. It may indeed be hazardous, but only if the PCs interact with it.
-- **Lairs**: An enemy encampment, hive, or source of heightened monster activity.
-- **Dungeons**: An explicitly dangerous locale, dungeon, or adventure site.
-
-### Draw Points of Interest
-
-- Draw the letter **H** close to a water source on the map. 
-- Roll 3-8 d6 dice on the map, collecting any dice that roll off the page and setting them aside.
-- Note the face-up result for each die, then use the [POI Die Drop Table](#poi-die-drop-table) to mark the type of POI on the map. For example, a die showing a 4 would indicate a Lair, denoted by the letter "L" on the page.
-- Roll any dice that fell off the map page, repeating the last step until none remain.
-- Starting with the Heart, number each POI on the map.
-- Roll on the relevant tables for each POI, including the Heart (usually a Waypoint or Settlement). Note the results for each in your notebook.
-
-> Some POIs may allow the PCs to see more of the world than what appears on their map.
-
-### POI Die Drop Table
-
-| **d6**  | **POI**                |
-| :------- | :---------------------- |
-| **1**   | Waypoint or Settlement |
-| **2-3** | Curiosity              |
-| **4**   | Lair                   |
-| **5-6** | Dungeon                |
  
-### Settlements
+#### Beispielfraktion
 
-Roll 1d20 for each column and combine the results.
+#### Typ
 
-| **d20** | **Settlements** | **Feature**                   |
-| :------- | :--------------- | :----------------------------- |
-| **1**   | Academy         | Built Atop Ruins              |
-| **2**   | Caravan         | Built on Bones of Giants      |
-| **3**   | Citadel         | Center of Learning            |
-| **4**   | City            | Close-Knit                    |
-| **5**   | Commune         | Divided                       |
-| **6**   | Compound        | Emits a Mysterious Hum        |
-| **7**   | Convent         | Famous for its Artisans       |
-| **8**   | Farmstead       | Famous for its Festivals      |
-| **9**   | Fortress        | Guarded by Trained Beasts     |
-| **10**  | Garrison        | Hides a Dangerous Portal      |
-| **11**  | Hamlet          | High Population Density       |
-| **12**  | Keep            | Impregnable                   |
-| **13**  | Monastery       | Integrated with Nature        |
-| **14**  | Outpost         | Known for its Hospitality     |
-| **15**  | Plantation      | Location of a Legendary Forge |
-| **16**  | Prison          | Moves or Revolves             |
-| **17**  | Stronghold      | Protected by a Great Warrior  |
-| **18**  | Town            | Ruled by a Powerful Faction   |
-| **19**  | Villa           | Steeped in Tradition          |
-| **20**  | Village         | Trading Hub                   |
+- **Gelehrte**: *Königliche Zunft der Kartografen*. Selbst von der Königsfamilie respekiert und gefürchtet.
 
-### Waypoints
+### Vorteile
 
-Roll 1d20 for each column and combine the results.
+- **Werkzeuge**: Eine *Karte der Toten*. Es wird gesagt, die Karte zeige einen Weg ins Land der Toten.
 
-| **d20** | **Waypoints** | **Feature**                      |
-| :------- | :------------- | :-------------------------------- |
-| **1**   | Archive       | A Haven for Outcasts             |
-| **2**   | Asylum        | Built on Sacred Grounds          |
-| **3**   | Bazaar        | Contains a Powerful Artifact     |
-| **4**   | Beacon Tower  | Cursed By Previous Occupants     |
-| **5**   | Bunker        | Decrepit Buildings               |
-| **6**   | Cabin         | Distrustful Occupants            |
-| **7**   | Campground    | Does Not Appear on Any Map       |
-| **8**   | Guildhall     | Front for Illegal Operations     |
-| **9**   | Hospice       | Host to a Renowned Artisan       |
-| **10**  | Hunting Lodge | Known for its Elaborate Defenses |
-| **11**  | Inn           | Occupants Are Lawful to a Fault  |
-| **12**  | Observatory   | Occupants Are Overly Formal      |
-| **13**  | Reservoir     | Outsiders Are Barred             |
-| **14**  | Sanatorium    | Outsiders Cannot Carry Weapons   |
-| **15**  | Sanctuary     | Part of an Illegal Trade Route   |
-| **16**  | Shrine        | Popular Pilgrim Destination      |
-| **17**  | Temple        | Protects a Powerful Object       |
-| **18**  | Trading Post  | Reclusive Occupants              |
-| **19**  | Watchtower    | Sits on Natural Deposits         |
-| **20**  | Work Camp     | Technologically Advanced         |
+- **Ruhm**: Niemand würde es wagen, sich der Zunft öffentlich zu widersetzen. Ihre Stimme hat Gewicht in den Städten.
 
-### Curiosities
+### Vertreter
 
-Roll 1d20 for each column and combine the results.
+- Horatia Confi, Vorsitzende der Zunft. Sie hat die *Karte der Toten* geborgen. WK 15
 
-| **d20** | **Curiosities**    | **Feature**            |
-| :------- | :------------------ | :---------------------- |
-| **1**   | Ancient Tree       | Abandoned Vessel       |
-| **2**   | Broken Tower       | Ancient Trash Heap     |
-| **3**   | Buried Megalith    | Buried Ley Line        |
-| **4**   | Collapsed Mill     | Buried Library         |
-| **5**   | Cracked Bell       | Carnivorous Plants     |
-| **6**   | Crystal Spire      | Celestial Mirror       |
-| **7**   | Dripping Archway   | Cult Ritual Site       |
-| **8**   | Echoing Fields     | Edible Fungus          |
-| **9**   | Enormous Fist      | Floating Debris        |
-| **10**  | Enormous Footprint | Hidden Market          |
-| **11**  | Floating Island    | Illusory               |
-| **12**  | Frozen Graveyard   | Impossible Music       |
-| **13**  | Hanging Bridges    | Infested With Vermin   |
-| **14**  | Illegible Signpost | Irregular Gravity      |
-| **15**  | Leviathan Skeleton | Isolated Weather       |
-| **16**  | Oddly-Shaped Lake  | Only Appears at Night  |
-| **17**  | Petrified Trees    | Perpetual Mist         |
-| **18**  | Purple Geysers     | Perpetual Shadows      |
-| **19**  | Singing Stones     | Site of Ancient Battle |
-| **20**  | Sunken City        | Unstable Ground        |
+#### Agenda
 
-### Lairs
+- Eine fähige Gruppe wird angeheuert um Horatia zu einem Standort auf der Karte zu eskortieren.
+- Ein Vorstoß ins Land der Toten, um den ursprünglichen *Gründer* der Zunft zu finden.
+- Der Gründer kehrt in die Städte zurück und stürzt die Herrschenden des Landes.
 
-Roll 1d20 for each column and combine the results.
+#### Hindernis
 
-| **d20** | **Lair**            | **Feature**         |
-| :------- | :------------------- | :------------------- |
-| **1**   | Abandoned Tower     | Abandoned           |
-| **2**   | Ancient Prison      | At Crossroads       |
-| **3**   | Collapsed Mine      | Baited Entrance     |
-| **4**   | Colossal Hive       | Bioluminescence     |
-| **5**   | Crashed Ship        | Constant Screaming  |
-| **6**   | Crumbling Fort      | Entry Forbidden     |
-| **7**   | Dry Aqueduct        | Faction Hideout     |
-| **8**   | Enormous Stump      | Hidden Exit         |
-| **9**   | Forgotten Graveyard | Odd Machinery       |
-| **10**  | Hidden Burrow       | Piles of Bones      |
-| **11**  | Hollow Obelisk      | Previously Occupied |
-| **12**  | Overgrown Garden    | Religious Graffiti  |
-| **13**  | Primeval Menhirs    | Scattered Traps     |
-| **14**  | Primitive Bridge    | Scavengers Prowl    |
-| **15**  | Rotted Mill         | Signs Posted        |
-| **16**  | Ruined Town         | Something Sleeps    |
-| **17**  | Rusted Construct    | Symbiotic Entity    |
-| **18**  | Spiked Cave         | Training Camp       |
-| **19**  | Sunken Grotto       | Underwater          |
-| **20**  | Unruly Copse        | Waste Pit           |
+Die *Zunft* wurde gewarnt: ein gut plazierter Maulwurf wirkt in ihren Reihen.
 
-### Dungeons
+#### Fraktionsregeln
 
-Roll 1d20 for each column and combine the results.
+- Normalerweise handeln Fraktionen unabhängig von den Handlungen der Spielcharaktere. Tun die SC nichts, handeln Fraktionen auf eigene Faust, um ihre Ziele zu erreichen.
+- Die **Spielleitung** sollte sich auf die Umstände der Spielwelt stützen, um festzustellen, ob eine Fraktion mit ihrer Agenda vorankommt.
+- Manche Ziele sind an einen Zeitpunkt oder bestimmte Vorrausetzungen gebunden. Mitunter ist es angebracht, ein neues Ziel zu definieren. Etwa nach einem großen Ereignis, einer Allianz oder Reibereien zwischen Fraktionen.
+- Ist eine Fraktion in der Position, ein Ziel zu erreichen, würfle einen **W6** auf der Tabelle [Fraktionshandlungen](#Fraktionshandlungen).
+- Arbeiten zwei Fraktionen *gegeneinander*, macht die Fraktion, die dem *höheren Risiko* ausgesetzt ist, einen WK Rettungswurf und nimmt dabei den Wert ihres höchsten Vertreters. Scheitert sie, würfelst sie diesmal nicht auf die [Fraktionshandlungen](#Fraktionshandlungen)tabelle.
 
-| **d20** | **Type**      | **Feature**  |
-| :------- | :------------- | :------------ |
-| **1**   | Burial Ground | Abandoned    |
-| **2**   | Cave          | Buried       |
-| **3**   | Cellar        | Burnt        |
-| **4**   | Crypt         | Clockwork    |
-| **5**   | Den           | Collapsed    |
-| **6**   | Estate        | Crumbling    |
-| **7**   | Fort          | Crystalline  |
-| **8**   | Great Hall    | Floating     |
-| **9**   | Laboratory    | Flooded      |
-| **10**  | Manor         | Fungal       |
-| **11**  | Mine          | Inverted     |
-| **12**  | Outpost       | Isolated     |
-| **13**  | Palace        | Mirrored     |
-| **14**  | Prison        | Otherworldly |
-| **15**  | Ruined City   | Overgrown    |
-| **16**  | Stronghold    | Petrified    |
-| **17**  | Temple        | Remote       |
-| **18**  | Tomb          | Sealed       |
-| **19**  | Tower         | Toxic        |
-| **20**  | Workshop      | Warped       |
+#### Fraktionshandlungen
 
-> See the [Dungeon Seeds](/second-edition/wardens-guide/dungeon-seeds) chapter for how to flesh out each Dungeon POI for your setting.
+| **W6** | **Konsequenz**             | **Auswirkung**                                                        |
+| :----- | :------------------------- | :-------------------------------------------------------------------- |
+| **1**  | **Scheitern**              | Ein neues **Hindernis** taucht auf und ein **Vorteil** geht verloren. |
+| **2**  | **Rückschlag**             | Ein **Vorteil** geht verloren.                                        |
+| **3**  | **Status Quo**             | Nichts gewonnen, nichts verloren.                                     |
+| **4**  | **Eingeschränkter Erfolg** | Ein **Ziel** wird erreicht, aber ein **Vorteil** geht verloren.       |
+| **5**  | **Erfolg**                 | Ein **Ziel** wird erreicht und **Vorteile** bleiben erhalten.         |
+| **6**  | **Hervorragender Erfolg**  | Ein **Ziel** wird erreicht und ein neuer **Vorteil** wird gewonnen.   |
 
-## Paths
+> Die Handlungen der SC können eine **Fraktionshandlung** obsolet machen oder das Ergebnis eines Wurfs in die ein oder andere Richtung verschieben.
 
-**Paths** act as geographic connectors on the map, ranging from well-traveled roads and trails to rough wilderness routes. Paths should provide compelling choices between POIs, where factors such as safety, speed, and travel difficulty must be weighed. 
+### Topographie
 
-### Path Types
+Die Landschaft und natürlichen Merkmale einer Region sind essentiell für jede Karte. Sie beeinflussen die örtliche Geschichte, Rohstoffe, Siedlungen, Kultur und vieles mehr.
 
-- **Standard** paths are obvious or well-trod routes between two POIs. _Represented by a thick line._
-- **Hidden** paths do not appear on any known maps. Their discovery always requires some kind of cost. _Represented by a dashed line._
-- **Conditional** paths may be blocked or require specialized tools (boats, climbing gear, etc.) to cross. Others may even be impossible to navigate without a map or guide. _Represented by a crossed line._
+#### Landmarken
 
-### Draw Paths
+**Landmarken** sind einzigartige und auffällige Schauplätze, die auch als Orientierungspunkt dienen: Türme, Berge, hohe Gebäude, usw. Sie helfen Reisenden, sich zurechtzufinden und sind *besonders* von einer erhöhten Position und bei klarer Sicht erkennbar. Landmarken werden *auf Karten mit einem Dreieck markiert.*
 
-- Starting with the Heart, create 1-4 paths between each location. 
-  - Create loops, branching paths, dead-ends, and shortcuts between POIs.
-  - Some paths may be parts of a chain and tied to a particular terrain (mountain passes, rivers, etc.).
-  - Some paths are Conditional, represented by a crossed line.
-  - Some paths are Hidden, represented by a dashed line.
-- Designate each path using the number of a POI and its connecting point, e.g. 1 &harr; 3. Indicate this in your notebook under the originating POI or in a separate section.  
-- Decide whether a path represents a road, a trail, or a wilderness route, and write the results in your notebook.
-- Roll on the [Path Features](#path-features) table for each path, writing the results in your notebook. 
-- Determine the path distances between POIs, and note the duration on the map:
-  - A Watch is 8 hours long. Denote days between POIs wherever possible (typically two Watches and one rest per day of travel).
-  - A short distance between POIs takes one Watch to traverse, a medium distance takes two Watches, and a long distance takes three Watches. 
-  - For Trails, add 1 more Watch, and for Wilderness routes, add 2 additional Watches.
+#### Landschaften zeichnen
 
-### Path Features
+1. Würfle **1W6** und dann eine Anzahl gleich dem Ergebnis auf die Karte. Sammle alle Würfel ein, die vom Blatt gefallen sind und leg sie zur Seite.
+2. Notiere das Ergebnis jedes Würfels und nutze die [Geländetyp](#Geländetyp)tabelle um die Art der Landschaft zu bestimmen. Ein Würfel der eine 4 zeigt, würde beispielsweise für schwieriges Gelände stehen.
+3. Zeichne lange geschwungene Linien auf die Karte, um die Bereiche um jeden Würfel abzugrenzen.
+4. Würfle auf die jeweilige Tabelle des Geländetyps, um Gelände und Landmarken auf die Karte zu übertragen
+	- ersetze den Würfel mit einem gezeichneten Dreieck
+	- würfle die übrigen Würfel auf das Blatt, wiederhole bis keine mehr übrig sind
+	- gibt es Leerstellen auf der Karte, würfle einfach erneut und nutze das Ergebnis dafür
 
-Roll 1d20 for each column and combine the results.
+### Geländetyp
+| **w6**  | **Schwierigkeit** |
+| :------ | :---------------- |
+| **1-3** | Leicht            |
+| **4-5** | Schwierig         |
+| **6**   | Gefährlich        |
 
-| **d20** | **Feature**           | **Condition**                |
-| :------- | :--------------------- | :---------------------------- |
-| **1**   | Abandoned Fields      | Bandit Ambushes              |
-| **2**   | Blood-Red             | Blocked by Giant Boulder     |
-| **3**   | Buried Charms         | Collapsed Bridge             |
-| **4**   | Cattle Prints         | Confusing to Navigate        |
-| **5**   | Constant Patrols      | Dense Bramble                |
-| **6**   | Dead Vegetation       | Divided by Political Dispute |
-| **7**   | Disappearing          | Erratic Weather              |
-| **8**   | Diseased Animals      | Frequent Flash Floods        |
-| **9**   | Follows the Stars     | Gets Extremely Cold          |
-| **10**  | Frequent Pilgrims     | Heavy Toll Required          |
-| **11**  | Massive Grooves       | Labyrinthine Canyons         |
-| **12**  | Mile Markers          | Night Predators              |
-| **13**  | Mineral Flecks        | Occasional Stampedes         |
-| **14**  | Newly Made            | Overcrowded                  |
-| **15**  | Overgrown             | Passes over Rapids           |
-| **16**  | Rusted Tools          | Poisonous Fruit              |
-| **17**  | Shriveled Away        | Smoke-filled                 |
-| **18**  | Shredded              | Steep Climb                  |
-| **19**  | Twisted               | Thick Evening Mist           |
-| **20**  | Ubiquitous Footprints | Uneven, Soggy Ground         |
+### Leicht
 
-### Put It All Together
+Würfle 1W20 für jede Spalte und kombiniere die Ergebnisse.
+| **W20** | **Gelände**      | **Landmarke**          |
+| :------ | :--------------- | :--------------------- |
+| **1**   | Hänge            | Zerbrochene Sonnenuhr  |
+| **2**   | Senken           | Steinkreis             |
+| **3**   | Ackerland        | Runder Irrgarten       |
+| **4**   | Hochland         | Wolkenleiter           |
+| **5**   | Vorgebirge       | Trockenes Aquädukt     |
+| **6**   | Bergtal          | Riesige Fußabdrücke    |
+| **7**   | Graßland         | Umgestürzte Säulen     |
+| **8**   | Tiefes Flussbett | Falsche Oase           |
+| **9**   | Heide            | Thron eines Riesen     |
+| **10**  | Tiefland         | Glitzernde Wasserfälle |
+| **11**  | Wiesen           | Goldene Brücke         |
+| **12**  | Hochmoor         | Großes Steingesicht    |
+| **13**  | Graßsteppe       | Großes Wasserrad       |
+| **14**  | Weideland        | Herzbaum               |
+| **15**  | Flachland        | Trüber See             |
+| **16**  | Plateau          | Verwunschener Wald     |
+| **17**  | Prärie           | Grube mit kaltem Feuer |
+| **18**  | Savanne          | Silbernes Gesicht      |
+| **19**  | Steppen          | Erdfall                |
+| **20**  | Weite Täler      | Titanisches Tor        |
 
-Ask yourself the following questions:
+### Schwierig
 
-- What would draw people to this region? What keeps them here?
-- How do the people here think of outsiders? How do outsiders think of them?
-- What power do the Factions have over the people who live here?
-- Who or what threatens their agendas?
-- How would a faction interact with any newcomers (e.g. an adventuring party)?
-- How does the region's terrain and weather affect the people that live here? 
+Würfle 1W20 für jede Spalte und kombiniere die Ergebnisse.
+| **W20** | **Gelände**     | **Landmarke**                  |
+| :------ | :-------------- | :----------------------------- |
+| **1**   | Ödland          | Algenfälle                     |
+| **2**   | Schlucht        | Basaltsäulen                   |
+| **3**   | Dickicht        | Riesenfriedhof                 |
+| **4**   | Riffe           | Hängebrücke                    |
+| **5**   | Wüste           | Kegel aus Schlacke             |
+| **6**   | Dünen           | Feuergruben                    |
+| **7**   | Mündung         | Wald aus Pfeilen               |
+| **8**   | Niedermoor      | Gefrorener Wasserfall          |
+| **9**   | Lichter Wald    | Pilzwald                       |
+| **10**  | Heidelandschaft | Halbvergrabene Arche           |
+| **11**  | Hügel           | Hängendes Tal                  |
+| **12**  | Mangroven       | Umgekehrter Leuchtturm         |
+| **13**  | Marschland      | Leviathanenknochen             |
+| **14**  | Moorlandschaft  | Riesiger Krater                |
+| **15**  | Regenwald       | Riesige Dungkugel              |
+| **16**  | Büsche          | Spiegelnde Salzflächen         |
+| **17**  | Taiga           | Nebelverhangene Stufenpyramide |
+| **18**  | Gestrüpp        | Wald aus Stalagmiten           |
+| **19**  | Tundra          | Versunkener Koloss             |
+| **20**  | Dichter Wald    | Titanischer Tisch              |
 
-You should now have a sufficient idea about the people and terrain of this region, and your first region is now complete. To expand your realm, repeat the process as many times as you wish.
+### Gefährlich
 
-For example, if my results described a people that were religious and sought conversion, I'd assume they were a proud folk, prone to religious extremes and proselytizing. And if their primary resource was land, yet spices were rare, I'd assume they grew their own food, but due to a religious prohibition their cuisine was often bland.
+Würfle 1W20 für jede Spalte und kombiniere die Ergebnisse.
 
-Presume that for a faction the result was a group of Nomads, with conviction their primary advantage. I could then assume that their elites were a class of religious chiefs. If the faction's agenda was to cultivate a rare resource, but they were hindered by cultural taboos, I might decide that they had hired the party to take on the task instead. Perhaps the object of their quest was a unique plant, only grown in a distant place, and that the mission must remain a secret!
- 
-Finally, the party would meet with one of the faction agents: a spy posing as a peddler. Only she could tell them where the plant grew, and how to cultivate it. I keep in mind that this person should likely appear in an important place such as the region's **Heart**.
+| **W20** | **Gelände**      | **Landmarke**          |
+| :------ | :--------------- | :--------------------- |
+| **1**   | Bergwiesen       | Aktiver Vulkan         |
+| **2**   | Morast           | Schwefelhöhlen         |
+| **3**   | Felslandschaft   | Knochenberge           |
+| **4**   | Höhlen           | Kristallwälder         |
+| **5**   | Klippen          | Kuppel der Finsternis  |
+| **6**   | Krater           | Riesiger Insektenbau   |
+| **7**   | Gletscherspalten | Schwebendes Objekt     |
+| **8**   | Geysire          | Inaktives Konstrukt    |
+| **9**   | Gletscher        | Landnarbe              |
+| **10**  | Klamm            | Große Lüftungsschächte |
+| **11**  | Katakomben       | Magmaskulpturen        |
+| **12**  | Eisfelder        | Mann auf dem Berg      |
+| **13**  | Dschungel        | Meteorgarten           |
+| **14**  | Vulkanlandschaft | Vulkanglasnadel        |
+| **15**  | Berge            | Umgekehrter Wasserfall |
+| **16**  | Torfmoor         | Schwefelfluss          |
+| **17**  | Pfuhl            | Sirenensteine          |
+| **18**  | Kluft            | Himmelswurzel          |
+| **19**  | Sümpfe           | Titanischer Brustkorb  |
+| **20**  | Verheertes Land  | Tränende Blase         |
+
+#### Flüsse, Seen und Meere
+
+Jede Region sollte irgendeinen Zugang zu Wasser haben. Woher sonst würden die Einheimischen ihr Trinkwasser bekommen oder Nachrichten aus dem übrigen Reich erhalten?
+- Für Gewässer zeichne zuerst eine geschwungene Linie vom höchstgelegenen Punkt der Karte (z.B. Berge) zum niedrigsten (z.B Graßland)
+- Fließt der Fluss nun durch erhöhtes Gelände, endet er vielleicht in einem **See**. Hat deine Karte ein Meer, endet er vielleicht da. Ansonsten kann er auch über den Bereich der Karte weiterfließen.
+
+### Wetter
+
+Das Wetter hat großen Einfluss auf die Menschen, die Kultur und die Landschaft einer Region. Es bestimmt, welche Art von Kleidung die Abenteurer tragen müssen, welche Werkzeuge sie brauchen und wie anstrengned die Reise wird.
+Um das übliche Wetter einer Region zu bestimmen, würfle auf die [Wetter](#Wetter)tabelle, für jede Jahreszeit. Optional kannst du für bestimmtes Gelände oder Landmarken auch auf der [Ungewöhnliches Wetter](#Ungewöhnliches%20Wetter)-Tabelle würfeln.
+
+#### Wetter
+| **W6** | **Frühling**        | **Sommer**              | **Herbst**           | **Winter**            |
+| :----- | :------------------ | :---------------------- | :------------------- | :-------------------- |
+| **1**  | Mild und sonnig     | Heiß und sonnig         | Schön, leichte Brise | Mild und klar         |
+| **2**  | Schön und nieselig  | Schön und wolkig        | Mild und windig      | Kühl und windig       |
+| **3**  | Kühl, leichte Brise | Mild und regnerisch     | Kühl und neblig      | Kalt und regnerisch   |
+| **4**  | Mild und wolkig     | Kühl und stürmig        | Kalt und wolkig      | Frostif und stürmisch |
+| **5**  | Kalt und windig     | Heiß und feucht         | Kalt und regnerisch  | Eisig mit Schnee      |
+| **6**  | Kalt und regnerisch | Brütend heiß und feucht | Kalt und stürmisch   | Eisiger Schneesturm   |
+
+
+#### Ungewöhnliches Wetter
+| **W20** | **Wetter**                                                                                                                          |
+| :------ | :---------------------------------------------------------------------------------------------------------------------------------- |
+| **1**   | Einmal im Jahr taucht zufällig ein Nebel auf, welcher metallene Oberflächen in Gold verwandelt.                                     |
+| **2**   | Nordlichter, die selbst am Tag zu sehen sind.                                                                                       |
+| **3**   | Vögel fliegen rückwärts, bewegen sich aber dennoch vorwärts.                                                                        |
+| **4**   | Tage sind unberechenbar. Die Sonne bewegt sich eine zeitlang rückwärts und springt wieder vorwärts, wenn es schlagartig Nacht wird. |
+| **5**   | Fernes Glockenspiel statt Donner. Ein rauchiger süßlicher Wind weht von Westen heran.                                               |
+| **6**   | Gigantische, fleischige Augen starren aus dem Himmel herab. Ihre Pupillen erleuchten die Nacht.                                     |
+| **7**   | Plötzliche Bewegungen aus den Augenwinkeln, die keinen Ursprung haben.                                                              |
+| **8**   | Nebel der den Bauch füllt (keine Rationen notwendig). Erbrechen am nächsten Tag.                                                    |
+| **9**   | Seen und Flüsse verdampfen innerhalb von Minuten und bilden Sturmfronten, die das Land unter Wasser setzen.                         |
+| **10**  | Es regnet regelmäßig kleine Wasserbewohner (Kaulquappen, Frösche, kleine Fische). Keiner weiß woher sie kommen.                     |
+| **11**  | Regenbögen haben die meisten ihrer Farben verloren und flimmern ab und zu. Regentropfen sind verschiedenfarbig.                     |
+| **12**  | Wehende Staubwolken, die nach Zimt riechen. Sie sorgen für einen langanhaltenden Husten.                                            |
+| **13**  | Schatten die zufällig auftauchen. Tiere werden scheu.                                                                               |
+| **14**  | Die Luft scheint dicht und schwer zu sein. Das Atmen fällt schwer.                                                                  |
+| **15**  | Wolken sehen wie Gesichter aus. Sie scheinen zu lächeln.                                                                            |
+| **16**  | Der Mond erscheint größer und summt leise am Nachthimmel.                                                                           |
+| **17**  | Nachts leuchtet der Regen schwach. Er kann gesammelt werden aber der Schein lässt bald nach.                                        |
+| **18**  | Die Sterne ordnen sich neu an und bilden verworrene Muster. Navigation wird erschwert.                                              |
+| **19**  | Flüsternde Stimmen im Wind. Manche sagen, sie sprechen von der Zukunft.                                                             |
+| **20**  | Wenn es schneit, sind die Flocken warm und trocken.                                                                                 |
+
+## Schauplätze
+
+Schauplätze (**SP**) auf der Karte sind in die folgenden Kategorien unterteilt:
+
+- **Zentrum**: Die primäre Siedlung der Gegend. Sie ist nicht notwendigerweise der größte oder wichtigste Ort, sollte aber immer bedeutend für die Kultur und Einwohner der Gegend sein.
+- **Siedlungen**: Permanente, meist autarke Populationszentren, oft von einer Fraktion oder sonstigen Macht beherrscht.
+- **Wegpunkte**: Sichere Orte um Vorräte aufzufrischen, zu übernachten oder Wegbeschreibungen zu erhalten.
+- **Kuriositäten**: Markante Orte in der Wildnis, auffallend oder sonderbar. Eventuell auch gefährlich, aber nur wenn die SC damit interagieren.
+- **Hort**: Ein feindliches Lager, Brutstätte, Hort oder ähnliches mit vielen Monstern.
+- **Gewölbe**: Explizit gefährlicher Ort; Bauten, unterirdische Tunnel, Gewölbe oder anderweitiger Abenteuerschauplatz.
+  
+### Schaulplätze einzeichnen
+
+- Zeichne ein **Z** in der Nähe eines Gewässers auf der Karte ein.
+- Würfle 3-8 W6 auf die Karte. Sammle alle Würfel ein, die vom Blatt gefallen sind und leg sie zur Seite.
+- Notiere das Würfelergebnis für jeden Würfel und bestimme die jeweiligen Schauplätze mit Hilfe der [Schauplätze](#Schauplätze)tabelle. Eine 4 wäre zum Beispiel ein Hort, als "H" eingezeichnet.
+- Würfle die übrigen Würfel auf das Blatt und wiederhole bis keine mehr übrig sind.
+- Nummeriere jeden Schauplatz beginnend mit dem Zentrum.
+- Würfle für jeden Schauplatz auf der jeweiligen Tabelle, auch für das Zentrum (üblicherweise ein Wegpunkt oder eine Siedlung). Notiere die Ergebnisse.
+
+> Manche Schauplätze erlauben es den SC, mehr von der Welt zu sehen, als die Karte offenbart.
+
+### Schauplätze
+| **W6**  | **SP**                 |
+| :------ | :--------------------- |
+| **1**   | Wegpunkt oder Siedlung |
+| **2-3** | Kuriosität             |
+| **4**   | Hort                   |
+| **5-6** | Gewölbe                |
+
+### Siedlungen
+
+Würfle 1W20 für jede Spalte und kombiniere die Ergebnisse. 
+| **W20** | **Siedlung**          | **Eigenschaft**                         |
+| :------ | :-------------------- | :-------------------------------------- |
+| **1**   | Akademisch            | Auf alten Ruinen erbaut                 |
+| **2**   | Karawane              | Auf Riesenknochen errichtet             |
+| **3**   | Zitadelle             | Hort des Wissens                        |
+| **4**   | Großstadt             | Eingeschworene Gemeinschaft             |
+| **5**   | Kommune               | Gespalten                               |
+| **6**   | Komplex               | Ein mysteriöses Summmen ist zu hören    |
+| **7**   | Konvent               | Berühmt für seine Kunst                 |
+| **8**   | Gehöft                | Berühmt für seine Feste                 |
+| **9**   | Festung               | Von abgerichteten Tieren bewacht        |
+| **10**  | Garnison              | Versteckt ein gefährliches              |
+| **11**  | Weiler (kleines Dorf) | Hohe Bevölkerungsdichte                 |
+| **12**  | Burg                  | Uneinnehmbar                            |
+| **13**  | Kloster               | Im Einklang mit der Natur               |
+| **14**  | Außenposten           | Bekannt für seine Gastfreundschaft      |
+| **15**  | Plantage              | Standort einer legendären Schmiede      |
+| **16**  | Gefängnis             | Bewegt oder dreht sich                  |
+| **17**  | Bollwerk              | Von einem großen Krieger beschützt      |
+| **18**  | Stadt                 | Von einer mächtigen Fraktion beherrscht |
+| **19**  | Villa                 | In Traditionen verhaftet                |
+| **20**  | Dorf                  | Handelszentrum                          |
+
+### Wegpunkte
+
+Würfle 1W20 für jede Spalte und kombiniere die Ergebnisse.
+
+| **W20** | **Wegpunkt**  | **Eigenschaft**                                    |
+| :------ | :------------ | :------------------------------------------------- |
+| **1**   | Archiv        | Unterschlupf für Ausgestoßene                      |
+| **2**   | Asyl          | Auf heiligem Boden gebaut                          |
+| **3**   | Basar         | Beherbergt ein mächtiges Artefakt                  |
+| **4**   | Leuchtfeuer   | Von den vorherigen Bewohnern verflucht             |
+| **5**   | Bunker        | Verfallene Gebäude                                 |
+| **6**   | Hütte         | Misstrauische Bewohner                             |
+| **7**   | Lager         | In keiner Karte verzeichnet                        |
+| **8**   | Zunfthaus     | Tarngeschäft für kriminelle Machenschaften         |
+| **9**   | Hospitz       | Beherbergt einen bekannten Künstler                |
+| **10**  | Jagdhütte     | Bekannt für seine aufwendigen Verteidigungsanlagen |
+| **11**  | Herberge      | Bewohner sind kompromisslos rechtschaffen          |
+| **12**  | Observatorium | Bewohner treten äußerst förmlich auf               |
+| **13**  | Staubecken    | Außenstehende haben keinen Zutritt                 |
+| **14**  | Sanatorium    | Außenstehende dürfen keine Waffen tragen           |
+| **15**  | Zuflucht      | Teil einer illegalen Handelsroute                  |
+| **16**  | Schrein       | Beliebtes Pilgerziel                               |
+| **17**  | Tempel        | Beschützt einen mächtigen Gegenstand               |
+| **18**  | Handelsposten | Eigenbrötlerische Bewohner                         |
+| **19**  | Wachturm      | Liegt auf natürlichen Vorkommen                    |
+| **20**  | Arbeitslager  | Fortgeschrittene Technologie                       |
+
+### Kuriositäten
+
+Würfle 1W20 für jede Spalte und kombiniere die Ergebnisse.
+
+| **W20** | **Kuriosität**             | **Eigenschaft**           |
+| :------ | :------------------------- | :------------------------ |
+| **1**   | Uralter Baum               | Verlassenes Fahrzeug      |
+| **2**   | Zerstörter Turm            | Alte Müllhalde            |
+| **3**   | Vergrabener Megalith       | Vergrabene Ley-Linie      |
+| **4**   | Eingestürzte Mühlengebäude | Vergrabene Bibliothek     |
+| **5**   | Zersprungene Glocke        | Fleischfressende Pflanzen |
+| **6**   | Kristallspitze             | Himmlischer Spiegel       |
+| **7**   | Tropfender Bogengang       | Kultstätte                |
+| **8**   | Echofelder                 | Essbare Pilze             |
+| **9**   | Riesige Faust              | Treibgut                  |
+| **10**  | Riesige Fußabdrücke        | Versteckter Markt         |
+| **11**  | Schwebende Insel           | Trügerisch                |
+| **12**  | Gefrorener Friedhof        | Unmögliche Musik          |
+| **13**  | Hängebrücken               | Von Ungeziefer verseucht  |
+| **14**  | Unleserlicher Wegweiser    | Unregelmäßige Schwerkraft |
+| **15**  | Leviathanenskelett         | Isoliertes Wetter         |
+| **16**  | Eigenartig geformter See   | Taucht nur nachts auf     |
+| **17**  | Verwunschene Bäume         | Immerwährender Nebel      |
+| **18**  | Purpurne Geysire           | Immerwährende Düsternis   |
+| **19**  | Singende Steine            | Altes Schlachtfeld        |
+| **20**  | Versunkene Stadt           | Instabiler Boden          |
+
+### Hort
+
+Würfle 1W20 für jede Spalte und kombiniere die Ergebnisse.
+| **W20** | **Hort**                 | **Eigenschaft**           |
+| :------ | :----------------------- | :------------------------ |
+| **1**   | Verlassener Turm         | Verlassen                 |
+| **2**   | Antiker Kerker           | An einer Kreuzung         |
+| **3**   | Eingestürzte Mine        | Köder am Eingang          |
+| **4**   | Riesiger Insektenbau     | Biolumineszenz            |
+| **5**   | Gestrandetes Schiff      | Andauernde Schreie        |
+| **6**   | Verfallene Feste         | Zutritt verboten          |
+| **7**   | Ausgedrocknetes Aquädukt | Fraktionsversteck         |
+| **8**   | Enormer Baumstumpf       | Versteckter Ausgang       |
+| **9**   | Vergessener Friedhof     | Seltsame Apparaturen      |
+| **10**  | Verborgene Höhlen        | Gestapelte Knochen        |
+| **11**  | Hohler Obelisk           | Vor kurzem bewohnt        |
+| **12**  | Überwucherter Garten     | Religiöse Schmierereien   |
+| **13**  | Vorzeitliche Menhire     | Ausgelegte Fallen         |
+| **14**  | Primitive Brücke         | Aasfresser streifen herum |
+| **15**  | Verrottende Mühle        | Aufgestellte Schilder     |
+| **16**  | Ruinen einer Stadt       | Etwas das schläft         |
+| **17**  | Verrostetes Konstrukt    | Symbolische Wesenheit     |
+| **18**  | Stachelige Höhle         | Ausbildungslager          |
+| **19**  | Versunkene Grotte        | Unter Wasser              |
+| **20**  | Ungezähmter Hain         | Grube mit Unrat           |
+
+### Gewölbe
+
+Würfle 1W20 für jede Spalte und kombiniere die Ergebnisse.
+
+| **W20** | **Art**          | **Eigenschaft** |
+| :------ | :--------------- | :-------------- |
+| **1**   | Grabstätte       | Verlassen       |
+| **2**   | Höhle            | Vergraben       |
+| **3**   | Keller           | Verbrannt       |
+| **4**   | Krypta           | Uhrwerk         |
+| **5**   | Bau              | Eingestürzt     |
+| **6**   | Anwesen          | Verfallen       |
+| **7**   | Fort             | Kristallin      |
+| **8**   | Langhaus         | Schwebend       |
+| **9**   | Laboratorium     | Überflutet      |
+| **10**  | Herrenhaus       | Pilzig          |
+| **11**  | Mine             | Umgekehrt       |
+| **12**  | Außenposten      | Isoliert        |
+| **13**  | Palast           | Gespiegelt      |
+| **14**  | Kerker           | Jenseitig       |
+| **15**  | Verfallene Stadt | Überwuchert     |
+| **16**  | Festung          | Verwunschen     |
+| **17**  | Tempel           | Abgelegen       |
+| **18**  | Gruft            | Versiegelt      |
+| **19**  | Turm             | Giftig          |
+| **20**  | Werkstatt        | Verdreht        |
+
+> Wirf einen Blick ins Kapitel [Gewölbesaat](/second-edition/wardens-guide/dungeon-seeds) um deine Gewölbeschauplätze weiter auszuarbeiten
+
+
+## Pfade
+
+**Pfade** verbinden Orte auf der Karte miteinander, seien es häufig befahrene Straßen, Wege oder beschwerliche Wildnispfade. Bei der Wahl der Pfade, um zwischen SP zu Reisen, sollten Faktoren wie Sicherheit, Reisedauer und Gefahr abgewogen werden.
+
+### Pfadtypen
+
+- **Standard**pfade sind bekannte oder viel genutzte Wege zwischen zwei SP. *Als dicke Linie gekennzeichnet.*
+- **Versteckte** Pfade tauchen auf keiner bekannten Karte auf. Sie zu entdecken, ist immer mit Aufwand verbunden. *Als gestrichelte Linie gezeichnet.*
+- **Bedingte** Pfade, sind vielleicht blockiert oder nur mit spezieller Ausrüstung (Boote, Kletterausrüstung, usw.) passierbar. *Als gekreuzelte Linie gezeichnet.*
+
+### Pfade zeichnen
+
+- Beginnend mit dem Zentrum, zeichne 1-4 Pfade zwischen jedem Ort.
+	- Schaffe Schleifen, Abzweigungen, Sackgassen und Abkürzungen zwischen SP.
+	- Manche Pfade sind aneinandergereiht und abhängig von bestimmtem Gelände (Gebirgspässe, Flüsse, usw.).
+	- Manche Pfade sind bedingt und gekreuzelte Linie gezeichnet.
+	- Manche Pfade sind versteckt und als gestrichelte Linie gezeichnet.
+- Beschrifte jeden Pfad anhand der Nummer eines SP und seines Verbindungspunkts, z.B. 1 &harr; 3. Notiere es in deinen Aufzeichnungen bei den jeweiligen SP oder in einem eigenen Abschnitt.
+- Bestimme die Entfernung zwischen SP und notiere die Reisedauer auf der Karte:
+	- Eine Wache dauert acht Stunden. Wenn möglich bestimme die Reisedauer als Tage (üblicherweise zwei Wachen, und eine Rast pro Reisetag).
+	- Kurze Entfernungen zwischen SP können innerhalb einer Wache zurückgelegt werden, mittlere Entfernungen dauern zwei Wachen und lange Strecken drei.
+	- Für einfache Wege, füge eine zusätzliche Wache hinzu, für Wildnispfade zwei.
+
+### Pfadeigenschaften
+
+Würfle 1W20 für jede Spalte und kombiniere die Ergebnisse.
+
+| **W20** | **Eigenschaft**             | **Zustände**                                  |
+| :------ | :-------------------------- | :-------------------------------------------- |
+| **1**   | Brachliegende Felder        | Banditen liegen auf der Lauer                 |
+| **2**   | Blutrot                     | Von einem riesigen Felsblock versperrt        |
+| **3**   | Vergrabene Amulette         | Eingestürzte Brücke                           |
+| **4**   | Abdrücke von Viehherden     | Verwirrend zu navigieren                      |
+| **5**   | Ständige Patrouillen        | Dichtes Gestrüpp                              |
+| **6**   | Abgestorbene Vegetation     | Konflikt verschiedener politischer Interessen |
+| **7**   | Verflüchtigt sich           | Unberechenbares Wetter                        |
+| **8**   | Verendete Tiere             | Häufige Überflutungen                         |
+| **9**   | Folgt den Sternen           | Es wird extrem kalt                           |
+| **10**  | Viele Pilger                | Hat einen hohen Preis                         |
+| **11**  | Riesige Furchen             | Labyrintische Schluchten                      |
+| **12**  | Meilensteine                | Nachtaktive Jäger                             |
+| **13**  | Spuren von Mineralien       | Gelegentlich panische Tiere                   |
+| **14**  | Neu gebaut oder erschlossen | Überfüllt                                     |
+| **15**  | Überwuchert                 | Kreuzt Stromschnellen                         |
+| **16**  | Verrostete Werkzeuge        | Giftige Früchte                               |
+| **17**  | Verfallen                   | Rauchgeschwängert                             |
+| **18**  | Rissig                      | Steiler Anstieg                               |
+| **19**  | Verdreht                    | Dichter Frühnebel                             |
+| **20**  | Allgegenwärtige Fußabdrücke | Unregelmäßiger, schlammiger Untergrund        |
+
+### Fasse es zusammen
+
+Stell dir folgende Fragen:
+- Was zieht Leute in diese Gegend? Was hält sie dort?
+- Was halten die Einwohner von Außenstehenden? Was denken Außenstehende von den Einwohnern?
+- Welche Macht üben die Fraktionen über die Leute aus, die dort leben?
+- Wer oder was ist eine Gefahr für ihre Agenden?
+- Wie würde eine Fraktion auf Neuankömmlinge (wie z.B. eine Abenteurergruppe) reagieren?
+- Wie beeinflusst die Landschaft und das Wetter das Leben der Leute hier?
+
+Du solltest jetzt eine ungefähre Vorstellung von den Leuten und der Landschaft haben. Damit ist deine erste Region fertig. Um sie weiter auszubauen, wiederhole diese Prozedur einfach solange du willst.
+
+Wenn meine Resultate zum Beispiel eine Bevölkerung beschreiben, die religiös ist und nach Bekehrung strebt, würde ich annehmen, dass es stolze Leute sind, anfällig für religiöse Extreme und Missionierung. Und wenn die Region primär ländlich geprägt ist, aber Gewürze fehlen, würde ich annehmen, dass sie ihr Essen selbst anbauen, es aber wegen religöser Speisevorschriften eher fad schmeckt.
+
+Angenommen ich habe dazu eine Fraktion von Nomaden ausgewürfelt, deren Hauptvorteil Überzeugung ist. Ich könnte annehmen, dass sie von einer Klasse religiöser Häuptlinge geführt werden. Hätten sie die Agenda, einen seltenen Rohstoff zu erschließen, wären aber durch religiöse Tabus behindert, könnte ich entscheiden, dass sie stattdessen die Gruppe anheuern, um das für sie zu erledigen. Vielleicht ist das Ziel eine seltene Pflanze von einem entfernten Ort und die Suche danach muss geheim bleiben!
+
+Zuletzt könnte die Gruppe eine Vertreterin der Fraktion treffen: eine Spionin die sich als Hausiererin ausgibt. Nur sie kann ihnen sagen, wo die Pflanze wächst und wie sie zu kultivieren ist. Ich behalte im Hinterkopf, dass diese Person sehr wahrscheinlich an einem wichtigen Ort, wie dem **Zentrum** der Region, zu finden sein sollte.
