@@ -41,17 +41,18 @@ nav_order: 7
 ### Seeds
 | en                       | de                |
 | ------------------------ | ----------------- |
-| adventages               | Vorteile.         |
+| adventages               | Vorteile          |
 | agenda                   | Agenda            |
 | agents                   | Vertreter         |
 | easy (terrain)           | leicht            |
 | factions                 | Fraktionen        |
 | goals                    | Ziele             |
 | landmarks                | Landmarken        |
-| obstacles (factions)     | Probleme          |
+| obstacles (factions)     | Hindernisse       |
 | realm                    | Land              |
 | regions                  | Region            |
 | perilous (terrain)       | gefährlich        |
+| people                   | Einwohner         |
 | points of interest (POI) | Schauplätze (SP)  |
 | seed                     | Saat, Samen, Keim |
 | though (terrain)         | schwierig         |
